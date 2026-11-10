@@ -1,5 +1,12 @@
 # Codex Auto Resume
 
+> [!IMPORTANT]
+> **本项目已归档，不再维护。**「额度恢复后自动续跑」已作为内置功能集成进 **[AI 一手工具台 · ai-first-tools](https://github.com/feifeigong/ai-first-tools)**，请前往新仓库获取最新版本与后续更新。
+>
+> 新地址：https://github.com/feifeigong/ai-first-tools
+>
+> 本仓库已设为只读（Archive），Issue / PR 请移步新仓库。以下内容仅作历史存档，供仍在使用旧版本的人参考。
+
 Codex Plus 额度用完时，当前对话会停住。这个工具会在额度回来后，**在原来那条对话里自动继续**，不会新开聊天。
 
 Windows 和 macOS 都能用。
